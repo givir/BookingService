@@ -1,3 +1,4 @@
+*.DotSettings.user
 .idea/
 /BookingService.Booking/.idea/
 /BookingService.Booking/src/BookingService.Booking.Api/bin/
