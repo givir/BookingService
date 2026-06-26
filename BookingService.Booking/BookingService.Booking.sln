@@ -1,0 +1,68 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{77955401-6F81-4C48-BF8F-13D08BF06308}"
+	ProjectSection(SolutionItems) = preProject
+		docker-compose.yaml = docker-compose.yaml
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookingService.Booking.Api", "src\BookingService.Booking.Api\BookingService.Booking.Api.csproj", "{FFA1C4CE-A045-45AC-999E-992E76931B05}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookingService.Booking.Api.Contracts", "src\BookingService.Booking.Api.Contracts\BookingService.Booking.Api.Contracts.csproj", "{984ECFDD-7CFB-4ED6-B7A6-D448E368B9DF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookingService.Booking.Application", "src\BookingService.Booking.Application\BookingService.Booking.Application.csproj", "{118EE7D6-6125-4039-B2A2-760B0AD393C2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookingService.Booking.Domain", "src\BookingService.Booking.Domain\BookingService.Booking.Domain.csproj", "{F6CEB4C9-75F2-47B4-8147-4CE35A48F52B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookingService.Booking.Application.Contracts", "src\BookingService.Booking.Application.Contracts\BookingService.Booking.Application.Contracts.csproj", "{CE4E2397-E68A-4DBA-AB09-7A46263837A1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookingService.Booking.Domain.Contracts", "src\BookingService.Booking.Domain.Contracts\BookingService.Booking.Domain.Contracts.csproj", "{5E728312-7FD1-421C-9294-A113051AC618}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "_Tests", "_Tests", "{41308838-3908-4AD0-93D6-E154A4B13ADA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookingService.Booking.Domain.UnitTests", "tests\BookingService.Booking.Domain.UnitTests\BookingService.Booking.Domain.UnitTests.csproj", "{EAD4639A-7122-46BC-8177-5DBE1C3A27F7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookingService.Booking.Persistence", "src\BookingService.Booking.Persistence\BookingService.Booking.Persistence.csproj", "{9C521F0C-059B-4FE9-A8B6-D7B2E1AA79E1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FFA1C4CE-A045-45AC-999E-992E76931B05}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FFA1C4CE-A045-45AC-999E-992E76931B05}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FFA1C4CE-A045-45AC-999E-992E76931B05}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FFA1C4CE-A045-45AC-999E-992E76931B05}.Release|Any CPU.Build.0 = Release|Any CPU
+		{984ECFDD-7CFB-4ED6-B7A6-D448E368B9DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{984ECFDD-7CFB-4ED6-B7A6-D448E368B9DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{984ECFDD-7CFB-4ED6-B7A6-D448E368B9DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{984ECFDD-7CFB-4ED6-B7A6-D448E368B9DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{118EE7D6-6125-4039-B2A2-760B0AD393C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{118EE7D6-6125-4039-B2A2-760B0AD393C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{118EE7D6-6125-4039-B2A2-760B0AD393C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{118EE7D6-6125-4039-B2A2-760B0AD393C2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F6CEB4C9-75F2-47B4-8147-4CE35A48F52B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F6CEB4C9-75F2-47B4-8147-4CE35A48F52B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F6CEB4C9-75F2-47B4-8147-4CE35A48F52B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F6CEB4C9-75F2-47B4-8147-4CE35A48F52B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CE4E2397-E68A-4DBA-AB09-7A46263837A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE4E2397-E68A-4DBA-AB09-7A46263837A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE4E2397-E68A-4DBA-AB09-7A46263837A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE4E2397-E68A-4DBA-AB09-7A46263837A1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5E728312-7FD1-421C-9294-A113051AC618}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5E728312-7FD1-421C-9294-A113051AC618}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5E728312-7FD1-421C-9294-A113051AC618}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5E728312-7FD1-421C-9294-A113051AC618}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EAD4639A-7122-46BC-8177-5DBE1C3A27F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EAD4639A-7122-46BC-8177-5DBE1C3A27F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EAD4639A-7122-46BC-8177-5DBE1C3A27F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EAD4639A-7122-46BC-8177-5DBE1C3A27F7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9C521F0C-059B-4FE9-A8B6-D7B2E1AA79E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C521F0C-059B-4FE9-A8B6-D7B2E1AA79E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C521F0C-059B-4FE9-A8B6-D7B2E1AA79E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C521F0C-059B-4FE9-A8B6-D7B2E1AA79E1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{EAD4639A-7122-46BC-8177-5DBE1C3A27F7} = {41308838-3908-4AD0-93D6-E154A4B13ADA}
+	EndGlobalSection
+EndGlobal
